@@ -8,4 +8,4 @@ _Calculates_ sine of given number using a lookuptable (input: degree wrapped int
 ### ../cos
 _Calculates_ cosine of given number like ../sin (passes modified input to ../sin)
 
-### >> Check README.md for more information!
+## >> Check README.md for more information!
