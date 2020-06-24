@@ -9,7 +9,7 @@
 -Uses ../sin_lt to calculate result
 
 ### ../sin_bs
--Calculates sine of given number using the Bhaskara-Stroethoff formula
+-Calculates sine of given number using the Bhaskara-Stroethoff formula ( [Source](https://wiki.tcl-lang.org/page/Indian+Math+Bhaskara+%281%29+Sine+formula+and+extensions%2C+history+of+math++#40bfbc67dbcaeab0e1ce819e85d1747395c8a4b0f3d495a80058af0a606bf3d0))
 
 -Input: scaled by 100 & wrapped into [0..36000] (representing [0.00..360.00])
 
