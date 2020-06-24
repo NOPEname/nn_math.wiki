@@ -23,7 +23,7 @@
 ### ../sin_et
 -Calculates sine of given number using Minecraft commands (/tp, /scoreboard, /execute store)
 
--Input: scaled by 10000 & wrapped into [0..3600000] (representing [0.0000..360.0000])
+-Input: scaled by 100000 & wrapped into [0..36000000] (representing [0.00000..360.00000])
 
 -Output: scaled by 1000000 (example: 936 stands for 0.000936 )
 
