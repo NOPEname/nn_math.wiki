@@ -3,4 +3,4 @@
 
 ## [math:trig/..](https://github.com/NOPEname/math/wiki/math:trig)
 
-## >> Check README.md for more information!
+### >> Check README.md for more information!
