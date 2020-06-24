@@ -24,7 +24,9 @@
 (better > worse; much better >> much worse)
 
 -Speed: _lt > _bs >> _et
+
 -Accuracy: _lt > _et > _bs
+
 -Input range: _et > _bs >> _lt
 
 -> For most purposes _bs should be the best option. Choose _et only if high accuracy + big input range is needed. Choose _lt only if most accurate result is needed
