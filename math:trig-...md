@@ -31,12 +31,12 @@
 -Uses ../sin_et to calculate result
 
 ## Comparison:
-(better > worse; much better >> much worse)
+(better > worse)
 
--Speed: _lt > _bs >> _et
+-Speed: _lt > _bs > _et
 
 -Accuracy: _lt > _et > _bs
 
--Input range: _et > _bs >> _lt
+-Input range: _et > _bs > _lt
 
 ### -> For most purposes _bs should be the best option. Choose _et only if high accuracy + big input range is needed. Choose _lt only if most accurate result is needed
