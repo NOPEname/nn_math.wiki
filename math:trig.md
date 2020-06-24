@@ -22,6 +22,7 @@
 
 ## Comparison:
 (better > worse; much better >> much worse)
+
 -Speed: _lt > _bs >> _et
 -Accuracy: _lt > _et > _bs
 -Input range: _et > _bs >> _lt
